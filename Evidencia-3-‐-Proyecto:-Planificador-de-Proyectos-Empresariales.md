@@ -84,7 +84,7 @@ interactuar fácilmente con el programa. (Mensajes claros)
 
 ### ENTREGABLES
 
-- Programación I.Documento que contenga el diagrama de clases y la documentación del diseño del Diagrama de Clases. Link a repositorio en Github con el código fuente del programa.
+- Programación I. Documento que contenga el diagrama de clases y la documentación del diseño del Diagrama de Clases. Link a repositorio en Github con el código fuente del programa.
 - Base de Datos. Documento que contenga el modelo relacional resultante y la documentación del diseño de la Base de Datos (DER y Modelo Relacional).
   - Script ejecutable de la creación de la Base de Datos.
   - Script ejecutable con las instrucciones necesarias para la realización del CRUD de usuario.
