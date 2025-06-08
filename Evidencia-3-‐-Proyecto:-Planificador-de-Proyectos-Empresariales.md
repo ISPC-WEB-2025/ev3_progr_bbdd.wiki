@@ -1,7 +1,4 @@
-## Bienvenidos a la Wiki de la Evidencia 3 de Programación y Bases de Datos
-
-
-# PROYECTO: Planificador de Proyectos Empresariales
+# Ev3: PROYECTO: Planificador de Proyectos Empresariales
 
 ## Módulo: Iniciación a la Programación y Base de Datos - 2025
 
