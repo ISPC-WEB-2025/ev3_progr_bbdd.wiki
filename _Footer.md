@@ -1,1 +1,0 @@
-Bienvenidos a la Wiki del Equipo
